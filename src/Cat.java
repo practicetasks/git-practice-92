@@ -4,4 +4,8 @@ public class Cat {
     void jump() {
         System.out.println("Cat " + name + " jumping.....");
     }
+
+    void sleep() {
+        System.out.println("Cat is sleeping...");
+    }
 }
